@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eff6ff">
+  <title>ELVORA — Kerakli hamma narsa bir joyda</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">E</span><span>ELVORA</span></a>
+    <nav><a href="#explore">Kashf etish</a><a href="#about">Biz haqimizda</a></nav>
+    <button class="access-btn" id="accessOpen">♿ Qulayliklar</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">SIZ IZLAGAN NARSA — SHU YERDA</span>
+        <h1>Kerakli hamma narsa<br><em>bir joyda.</em></h1>
+        <p>Xizmatlar, do‘konlar, ta’lim, sog‘liq va kundalik ehtiyojlaringiz uchun qulay yo‘l toping.</p>
+        <a class="primary-btn" href="#explore">Izlashni boshlash <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="ELVORA qidiruv tasviri">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="search-visual"><span>⌕</span><div><b>Bugun nimani izlayapsiz?</b><small>Joylar, xizmatlar va imkoniyatlar</small></div><i>→</i></div>
+        <div class="float-card fc-one">✦ <b>Oson toping</b></div>
+        <div class="float-card fc-two">♿ <b>Hamma uchun qulay</b></div>
+      </div>
+    </section>
+
+    <section class="explore" id="explore">
+      <div class="section-heading"><div><span class="eyebrow">ELVORA QIDIRUV</span><h2>Nimani izlayapsiz?</h2></div><span class="muted">Namuna ma’lumotlar</span></div>
+      <div class="search-row"><span>⌕</span><input id="searchInput" placeholder="Masalan: dorixona, o‘quv markazi..." aria-label="Qidiruv"><select id="regionSelect" aria-label="Hudud"><option value="all">Barcha hududlar</option><option>Qo‘qon</option><option>Farg‘ona</option><option>Toshkent</option></select></div>
+      <div class="chips" id="categoryChips">
+        <button class="chip active" data-category="all">Barchasi</button>
+        <button class="chip" data-category="Xizmatlar">Xizmatlar</button>
+        <button class="chip" data-category="Savdo">Savdo</button>
+        <button class="chip" data-category="Ta’lim">Ta’lim</button>
+        <button class="chip" data-category="Sog‘liq">Sog‘liq</button>
+        <button class="chip" data-category="Joylar">Joylar</button>
+      </div>
+      <div class="results-meta"><b id="resultCount">6 ta natija</b><span>Demo katalog</span></div>
+      <div class="cards" id="results"></div>
+      <p class="empty hidden" id="emptyState">Mos natija topilmadi. Boshqa so‘z bilan qidirib ko‘ring.</p>
+    </section>
+
+    <section class="about" id="about"><div class="about-icon">✦</div><div><span class="eyebrow">BIZNING MAQSAD</span><h2>Har bir inson uchun qulay imkoniyat.</h2><p>ELVORA turli xizmat va joylarni topishni, ularni solishtirishni va ehtiyojingizga mos variantni tanlashni osonlashtirish g‘oyasiga asoslangan.</p></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">E</span><span>ELVORA</span></a><span>© 2026 ELVORA · Namuna loyiha</span></footer>
+
+  <dialog id="accessDialog">
+    <div class="dialog-head"><div><span class="eyebrow">MOSLASH</span><h2>Qulaylik sozlamalari</h2></div><button class="close-btn" id="accessClose" aria-label="Yopish">×</button></div>
+    <p class="muted">Siz uchun muhim bo‘lgan qulayliklarni belgilang.</p>
+    <label class="check"><input type="checkbox"> Pandussiz / zinapoyasiz kirish</label>
+    <label class="check"><input type="checkbox"> Lift mavjudligi</label>
+    <label class="check"><input type="checkbox"> Audio yo‘riqnoma</label>
+    <label class="check"><input type="checkbox"> Telefon orqali emas, matn orqali aloqa</label>
+    <label class="check"><input type="checkbox"> Sodda va tushunarli foydalanish</label>
+    <button class="primary-btn full" id="accessDone">Tayyor</button>
+  </dialog>
+  <dialog id="detailDialog"><button class="close-btn detail-close" id="detailClose">×</button><div id="detailContent"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
